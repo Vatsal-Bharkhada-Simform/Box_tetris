@@ -10,7 +10,7 @@ function fillNewBlocks(){
             index = (Math.floor(Math.random() * elements.length));
             let draggable = createElement(index);
             draggable.addEventListener("dragstart", () => { return false });
-            draggable.addEventListener("mousedown", (e) => handleDragAndDrop(draggable, e));
+            draggable.addEventListener("pointerdown", (e) => handleDragAndDrop(draggable, e));
 
             draggableWrapper.appendChild(draggable);
         }

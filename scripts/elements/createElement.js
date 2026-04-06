@@ -1,4 +1,5 @@
 import elements from "../models/elementBlueprint.js";
+import { gridChildren } from "./domElements.js";
 
 function createElement(index){
     let elem = elements[index];
@@ -15,8 +16,8 @@ function createElement(index){
     wrapper.dataset.index = index;
     wrapper.dataset.row = elem.row;
     wrapper.dataset.column = elem.column;
-    wrapper.style.gridTemplateRows = `repeat(${elem.row}, 50px)`;
-    wrapper.style.gridTemplateColumns = `repeat(${elem.column}, 50px)`;
+    wrapper.style.gridTemplateRows = `repeat(${elem.row}, ${gridChildren[0].offsetWidth}px)`;
+    wrapper.style.gridTemplateColumns = `repeat(${elem.column}, ${gridChildren[0].offsetHeight}px)`;
 
     return wrapper;
 }

@@ -10,6 +10,6 @@ draggables.forEach(draggable => draggable.addEventListener("dragstart", (e) => {
     e.preventDefault();
 }));
 
-draggables.forEach(draggable => draggable.addEventListener("mousedown", (e) => {
+draggables.forEach(draggable => draggable.addEventListener("pointerdown", (e) => {
     handleDragAndDrop(draggable, e);
 }));

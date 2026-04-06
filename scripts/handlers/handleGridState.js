@@ -48,7 +48,7 @@ function handleClearence(){
     for(let row of scoreStates.rowClearenceStack){
         for(let i = (row*8) ; i < ((row*8)+8) ; i++){
             console.log("clearing cell : " , i);
-            gridChildren[i].style.backgroundColor = "white";
+            gridChildren[i].classList.remove("filled");
             gridChildren[i].dataset.isFilled = "0";
         }
 
@@ -61,7 +61,7 @@ function handleClearence(){
 
         for(let i = column ; i < gridChildren.length ; i+=8){
             console.log("clearing cell : " , i);
-            gridChildren[i].style.backgroundColor = "white";
+            gridChildren[i].classList.remove("filled");
             gridChildren[i].dataset.isFilled = "0";
         }
 
