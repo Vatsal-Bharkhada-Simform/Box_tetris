@@ -70,6 +70,10 @@ function handleClearence(){
         }
     }
 
+    if(navigator.vibrate){
+        navigator.vibrate([100, 50, 100, 50, 100]);
+    }
+
     scoreStates.rowClearenceStack.length = 0;
     scoreStates.columnClearenceStack.length = 0;
 
